@@ -125,6 +125,11 @@ pre {
     margin-bottom: 0.8em;
 }
 
+.math {
+    font-family: "Cambria Math", "STIX Two Math", serif;
+    font-style: italic;
+}
+
 .triangle {
     font-size: 1em;
     display: inline-block;

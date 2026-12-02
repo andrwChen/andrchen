@@ -15,14 +15,74 @@
 {% include navbar.html %}
 <div id="content">
     <h1>Even + Odd = Odd</h1>
-    <p>A simple math parity proof.</p>
+    <p>A neat math parity proof.</p>
 
-    <p>The sum of any even number and odd number <em>always</em> results in an odd number.</p>
-    <p>Give it a shot: 2 (even) + 3 (odd) = 5 (odd). 126 + 333 = 459 (odd).</p>
-    <p>But there are an infinite number of integers (a.k.a., whole numbers). How can we guarantee
-    the sum of <em>ANY</em> even and odd number will <em>always</em> be odd?</p>
-    <p>This is where the below math proof comes handy:</p>
-
+    <p>
+        The sum of any even number and odd number <em>always</em> results in an odd number.
+    </p>
+    <p>
+        Give it a shot: 2 (even) + 3 (odd) = 5 (odd). 126 + 333 = 459 (odd).
+    </p>
+    <p>
+        But there are an infinite number of integers (a.k.a., whole numbers). How can we guarantee that the sum of
+        <em>ANY</em> even and odd number will <em>always</em> be odd?
+    </p>
+    <p>
+        This is where the below math proof comes handy:
+    </p>
+    <p>
+        An even number can be defined by <span class="math">2n</span>, where <span class="math">n</span> belongs to the
+        set of integers. In other words, an even number is any whole number multiplied by two. The way to express this
+        in math notation is as follows:
+    </p>
+    <p>
+        <span class="math">2n &isin; &Zopf;</span>. Note that <span class="math">&Zopf;</span> denotes the set of
+        integers.
+    </p>
+    <p>
+        Let's let some integer x be an even number. Hence, <span class="math">x = 2n, n &isin; &Zopf;.</span>
+    </p>
+    <p>
+        How do we define an odd number? Well, let's consider that the parity of a number (i.e., whether a number is even
+        or odd), alternates. For example, 0 is even. 1 is odd. 2 is even. 3 is odd. And so on and so forth. Thus, to
+        define an odd number, we can simply take any even number and add one to it. Using our definition of an even
+        number above, we can define an odd number as follows:
+    </p>
+    <p>
+       <span class="math">2m + 1, m &isin; &Zopf;.</span>
+    </p>
+    <p>
+        Let's make <span class="math">y</span> an odd number.
+    </p>
+    <p>
+        Our question asks us to prove that the sum of an even number and an odd number is odd. Using our definitions of
+        even and odd, we get the following:
+    </p>
+    <p>
+        <span class="math">x + y = (2n) + (2m + 1)</span>
+    </p>
+    <p>
+        Rearranging the right-hand side of the equation using the Associative Property of Addition, we get:
+    </p>
+    <p>
+        <span class="math">x + y = (2n + 2m) + 1</span>
+    </p>
+    <p>
+        Finally, we factor out the 2 to yield:
+    </p>
+    <p>
+        <span class="math">x + y = 2(n + m) + 1</span>
+    </p>
+    <p>
+        Based on the definitions of an even and odd number above, <span class="math">n &isin; &Zopf;</span> and
+        <span class="math">m &isin; &Zopf;</span>. Thus, <span class="math">n + m</span> must also belong to
+        <span class="math">&Zopf;</span>.
+        The right-hand side of the equation is precisely the definition of an odd number! An odd number is 2 times an
+        integer plus 1!
+    </p>
+    <p>
+        Thus, it has been proven that the sum of an even number and an odd number is always an odd number.
+    </p>
 
     <p>Check out my <a href="https://youtu.be/PelenqlgI94?si=_Wu1pK1lbeC2QiVD">YouTube video</a> on this proof.</p>
 </div>
